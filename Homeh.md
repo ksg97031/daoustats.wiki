@@ -1,0 +1,1 @@
+[hi](javascript:alert(1))
